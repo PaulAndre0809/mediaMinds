@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { motion, AnimatePresence } from 'motion/react'
 
+
 const links = [
   { label: 'About', href: '#about' },
   { label: 'Services', href: '#services' },
@@ -31,7 +32,7 @@ export default function Navbar() {
     >
       <motion.a href="#" initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.7 }}>
         <img
-          src="/src/assets/LOGO/mediaMindsLogo.png"
+          src="https://lirp.cdn-website.com/1fc9b044/dms3rep/multi/opt/mediaMindsLogoOnlyLandscape-1920w.png"
           alt="Media Minds UAE"
           className="h-10 brightness-110"
         />
